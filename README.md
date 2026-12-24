@@ -4,6 +4,17 @@ Production-grade dataset engineering and ALPR (Automatic License Plate Recogniti
 
 Covers the full lifecycle: raw dataset ingestion, inspection, EDA, quality assessment, harmonization, preprocessing, statistics, train/val/test splitting, YOLO11 vehicle and plate detection, YOLO26 character detection, optional CRNN OCR, and end-to-end evaluation.
 
+## Results
+
+Component results on validation data, from the project's final report:
+
+| Model | Precision | Recall | mAP@0.50 | mAP@0.50:0.95 |
+|-------|-----------|--------|----------|---------------|
+| YOLO11 plate detector (50-epoch run) | 92.02% | 91.24% | 96.24% | 82.38% |
+| YOLO26 character detector (38 classes) | 94.90% | 94.37% | 97.93% | 63.75% |
+
+End-to-end exact plate accuracy, character error rate and latency have not been measured yet.
+
 ## Architecture
 
 ```

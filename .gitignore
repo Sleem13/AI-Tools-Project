@@ -202,3 +202,7 @@ wandb/
 reports/*.pdf
 reports/*.html
 reports/video_jobs/
+
+# Tool scratch files and intermediate checkpoints
+.codex_tmp/
+models/ocr/ocr_epoch_*.pth
